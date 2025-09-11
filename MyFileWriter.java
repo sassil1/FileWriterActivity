@@ -66,4 +66,20 @@ public class MyFileWriter {
             e.printStackTrace();
         }
     }
+
+
+    public static void makeDir(String name){
+        File dir = new File(name);
+        dir.mkdir();
+    }
+
+    public static void makeFile(String name) throws IOException{
+        File file = new File(name);
+        file.createNewFile();
+    }
+
+    
+
+
+
 }
