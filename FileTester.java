@@ -5,4 +5,4 @@ public class FileTester {
 
         MyFileWriter.fileInHidden("regularFile.txt", "data", ".classified");
     }
-}
+} 
